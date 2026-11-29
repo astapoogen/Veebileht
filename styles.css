@@ -390,7 +390,7 @@ main {
   line-height: 56px;
 }
 
-.kontaktinfo-foto {
+.block img.kontaktinfo-foto {
     width: 96px;
     height: 96px;
     border-radius: 50%;
@@ -423,7 +423,7 @@ main {
     gap: 32px;
 }
 
-.asukohainfo-foto {
+.block img.asukohainfo-foto {
     width: 277px;
     height: 208px;
     display: block;
@@ -602,4 +602,8 @@ main {
 .kontaktinfo h3,
 .asukohainfo h3 {
     font-family: 'Inter', sans-serif;
+}
+
+.block img {
+  border-radius: 20px;
 }
