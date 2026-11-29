@@ -578,6 +578,26 @@ main {
   width: 100%;
 }
 
+#hero.paisefoto {
+    background-image: linear-gradient(rgb(0 0 0 / 52%), rgb(0 0 0 / 52%)), var(--paisepilt);
+    background-position: center;
+    background-size: cover;
+}
+
+.kodulehe-pais {
+    /* Tartu Ülikool: https://ut.ee/en/sisu/university-tartu-promotional-materials */
+    --paisepilt: url("img/delta-ohust.webp");
+}
+
+.kontaktide-pais {
+    /* Tartu Ülikool: https://math.ut.ee/en/MATHcompetition */
+    --paisepilt: url("img/delta-aatrium.webp");
+}
+
+.paisefoto h1, .paisefoto p {
+    color: var(--purewhite);
+}
+
 .kontaktinfo h3,
 .asukohainfo h3 {
     font-family: 'Inter', sans-serif;
