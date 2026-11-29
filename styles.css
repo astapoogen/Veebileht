@@ -43,7 +43,7 @@ h1, .title {
 h2, .subtitle {
     font-family: 'Kaisei Decol', sans-serif;
     font-weight: 600;
-    font-size: 24px;
+    font-size: clamp(16px, 3vw, 24px);
     line-height: 40px;
     margin: 0;
     color: var(--black)
@@ -473,28 +473,40 @@ main {
 }
 
 #päis {
+  position: sticky;
+  z-index: 1000;
+  top: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #b3b3b3;
-  padding: 16px 32px;
   width: 100%;
   box-sizing: border-box;
+  height: 70px;
+  margin-bottom: -70px;
+  padding: 16px 32px 16px 32px;
+  background: #3b77ff50;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
 }
 
 #päis .logo {
+  font-family: 'Kaisei Decol', sans-serif;
   font-weight: bold;
-  font-size: 32px;
+  font-size: clamp(24px, 4vw, 32px);
+  color: #e6edff;
 }
 
 #päis .nav-lingid a {
   text-decoration: none;
   margin-left: 15px;
-  color: black;
+  color: #E6EDFF;
+  display: inline-block;
+  transition: transform 0.2s ease;
 }
 
 #päis .nav-lingid a:hover {
   text-decoration: underline;
+  transform: translateY(-5px);
 }
 
 #hero {
@@ -502,53 +514,64 @@ main {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background-color: #eaeaea;
-  padding: 140px 20px;
   text-align: center;
   margin-bottom: 32px;
+  background-color: #00000030;
+  padding: 12rem 5%;
 }
 
 /* Sisukord läheb esimesse (vasakusse) veergu ja joondub paremale sisu kõrvale */
 #sisukord {
-    grid-column: 1;
-    justify-self: end;
-    position: sticky;
-    top: 32px;
-    background-color: #eaeaea;
-    padding: 15px;
-    width: 200px;
-    box-sizing: border-box;
-    margin: 0;
-    z-index: 3;
+  position: sticky;
+  z-index: 900;
+  grid-column: 1;
+  justify-self: end;
+  top: 32px;
+  background-color: #cddbff;
+  padding: 25px;
+  width: 200px;
+  box-sizing: border-box;
+  margin-top: 32px;
+  margin-left: -50px;
+  border-radius: 10px;
+  align-self: self-start;
 }
 
 #sisukord h2 {
   font-family: inherit;
-  font-size: 1.17em;
+  font-size: clamp(12px, 3vw, 20px);
   font-weight: bold;
   line-height: normal;
   margin: 0 0 10px 0;
-  border-bottom: 1px solid #b1b1b1;
-  padding-bottom: 5px;
+  border-bottom: 1px solid #0b162d;
+  padding-bottom: 8px;
 }
 
 #sisukord ul {
-  list-style-type: disc;
-  padding-left: 20px;
+  list-style-type: none;
+  padding-left: 0;
   margin: 0;
 }
 
 #sisukord li {
-  margin-bottom: 6px;
+  margin-bottom: 16px;
+}
+
+#sisukord li:last-child {
+  margin-bottom: 0;
 }
 
 #sisukord a {
-  color: #000000;
+  display: block;
+  color: #0b162d;
   text-decoration: none;
+  line-height: 1.4;
+  transition: transform 0.2s ease, color 0.2s ease;
 }
 
 #sisukord a:hover {
-  text-decoration: underline;
+  transform: translateX(5px);
+  color: #61719c;
 }
 
 .header-container {
