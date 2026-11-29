@@ -16,4 +16,4 @@ function toggleDropdown(buttonElement) {
     dropbtn.classList.toggle('show');
 }
 
-/* algne JS kood saad siit chattist ning tehti ise muudatusi vajadusel https://share.gemini.google/mGbYq3pPKYgV */
+/* algne JS kood saadi siit chattist ning tehti ise muudatusi vajadusel https://share.gemini.google/mGbYq3pPKYgV */
