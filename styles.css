@@ -594,6 +594,11 @@ main {
     --paisepilt: url("img/delta-aatrium.webp");
 }
 
+.koikteemad-pais {
+    /* Tartu Ülikool: https://math.ut.ee/en/MATHcompetition */
+    --paisepilt: url("img/delta-oues.png");
+}
+
 .paisefoto h1, .paisefoto p {
     color: var(--purewhite);
 }
