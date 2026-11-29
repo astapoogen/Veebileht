@@ -51,7 +51,7 @@ h2, .subtitle {
 
 .tutitle {
     font-family: 'Rubik', sans-serif;
-    font-weight: 700;
+    font-weight: 600;
     font-size: 32px;
     line-height: 56px;
     margin: 0;
@@ -60,7 +60,7 @@ h2, .subtitle {
 
 .tusubtitle {
     font-family: 'Rubik', sans-serif;
-    font-weight: 600;
+    font-weight: 500;
     font-size: 24px;
     line-height: 40px;
     margin: 0;
@@ -468,7 +468,7 @@ main {
 }
 
 .inforida a {
-    color: black;
+    color: var(--black);
     text-decoration: none;
 }
 
@@ -484,29 +484,25 @@ main {
   height: 70px;
   margin-bottom: -70px;
   padding: 16px 32px 16px 32px;
-  background: #3b77ff50;
+  background: #3b76ff77;
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-}
-
-#päis .logo {
-  font-family: 'Kaisei Decol', sans-serif;
-  font-weight: bold;
-  font-size: clamp(24px, 4vw, 32px);
-  color: #e6edff;
 }
 
 #päis .nav-lingid a {
   text-decoration: none;
   margin-left: 15px;
-  color: #E6EDFF;
+  color: var(--white);
   display: inline-block;
   transition: transform 0.2s ease;
 }
 
 #päis .nav-lingid a:hover {
-  text-decoration: underline;
   transform: translateY(-5px);
+}
+
+#päis .tutitle {
+  color: var(--white)
 }
 
 #hero {
@@ -527,7 +523,7 @@ main {
   grid-column: 1;
   justify-self: end;
   top: 32px;
-  background-color: #cddbff;
+  background-color: var(--secondary);
   padding: 25px;
   width: 200px;
   box-sizing: border-box;
@@ -543,7 +539,7 @@ main {
   font-weight: bold;
   line-height: normal;
   margin: 0 0 10px 0;
-  border-bottom: 1px solid #0b162d;
+  border-bottom: 1px solid var(--black);
   padding-bottom: 8px;
 }
 
@@ -563,7 +559,7 @@ main {
 
 #sisukord a {
   display: block;
-  color: #0b162d;
+  color: var(--black);
   text-decoration: none;
   line-height: 1.4;
   transition: transform 0.2s ease, color 0.2s ease;
@@ -571,7 +567,7 @@ main {
 
 #sisukord a:hover {
   transform: translateX(5px);
-  color: #61719c;
+  color: var(--quaternary);
 }
 
 .header-container {
