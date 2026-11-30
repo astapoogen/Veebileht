@@ -482,7 +482,6 @@ main {
   width: 100%;
   box-sizing: border-box;
   height: 70px;
-  margin-bottom: -70px;
   padding: 16px 32px 16px 32px;
   background: #3b76ff77;
   backdrop-filter: blur(10px);
@@ -511,6 +510,7 @@ main {
   justify-content: center;
   align-items: center;
   text-align: center;
+  margin-top: -70px;
   margin-bottom: 32px;
   background-color: #00000030;
   padding: 12rem 5%;
